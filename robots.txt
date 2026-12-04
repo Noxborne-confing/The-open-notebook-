@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://noxborne-confing.github.io/The-open-notebook-/sitemap.xml
